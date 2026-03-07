@@ -12,10 +12,10 @@
               <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
               <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
               <enclosure
-                  url="https://github.com/tgiferne/pricewatch-releases/releases/download/v1.0/PriceWatch.dmg"
-                  sparkle:edSignature="BrBJvqKm2nK6VSG+4QHpkSaXQg3qVtuX/w55hDabYtG5ydUdxYTUAdplgSyeviGictV0dEcg1fx9jzfKaw9TBQ=="
-                  length="2750147"
-                  type="application/octet-stream"/>
+                  url="https://github.com/tgiferne/pricewatch-releases/releases/download/v1.0/PriceWatch.zip"
+                  sparkle:edSignature="kMqRPknrQmvRM/5f1FDnghlIiRUnalEpVp4jB0NBWZx/ncAFPakufGlCw6SaSq0VDk6d0VO3/HWtesg9lVfpAA=="
+                  length="2275310"
+                  type="application/zip"/>
           </item>
       </channel>
   </rss>
